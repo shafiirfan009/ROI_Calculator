@@ -1,0 +1,7 @@
+.next/
+.next-local/
+node_modules/
+out/
+dist/
+coverage/
+*.log
